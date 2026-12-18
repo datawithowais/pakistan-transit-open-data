@@ -51,7 +51,7 @@ def head(title, desc, path, image):
 </head>
 <body>
 <header class="top"><nav>
-<a href="index.html">Overview</a><a href="peshawar.html">Peshawar</a><a href="karachi.html">Karachi</a><a href="islamabad.html">Islamabad</a>
+<a href="index.html">Overview</a><a href="peshawar.html">Peshawar</a><a href="karachi.html">Karachi</a><a href="islamabad.html">Islamabad CDA Metro</a>
 </nav></header>
 <main>
 """
@@ -279,8 +279,8 @@ def page_islamabad():
     fare = FARES[FARES.city == "Islamabad"].fare_pkr.unique()
     ex = EXCLUDED[EXCLUDED.city == "Islamabad"]
     no_tt = r[r.weekday_departures.isna()].route_short_name.tolist()
-    title = "Islamabad public transport: open data analysis | Muhammad Owais, transportation data scientist"
-    desc = (f"Open data look at Islamabad's Capital Development Authority bus routes: {int(s.routes)} routes, "
+    title = "Islamabad CDA Metro: open data analysis | Muhammad Owais, transportation data scientist"
+    desc = (f"Open data look at the Islamabad CDA Metro network (Capital Development Authority Metro Bus and feeder routes): {int(s.routes)} routes, "
             f"{n(s.stop_locations)} stop locations, weekday frequencies and the population within 500 m of a stop.")
     gl, bl = metro.loc["Green Line"], metro.loc["Blue Line"]
     obs = [
@@ -306,7 +306,7 @@ def page_islamabad():
     ]
     rt = r.copy()
     body = [head(title, desc, "islamabad.html", "img/map_islamabad.png"),
-            "<h1>Islamabad public transport: what open data shows</h1>", AUTHOR_LINE,
+            "<h1>Islamabad CDA Metro: what open data shows about the bus network</h1>", AUTHOR_LINE,
             f"<p class=lede>This page looks at bus routes that an openly downloadable GTFS feed lists under the Capital Development Authority. "
             f"A route is included only if all of its stops lie inside Islamabad Capital Territory, allowing up to 250 m for stops on boundary roads. "
             f"{len(ex)} listed routes ({', '.join(ex.route_short_name)}) have stops further outside and are left out.</p>",
