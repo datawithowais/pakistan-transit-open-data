@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+build/
+.venv/
+# Raw downloads are kept outside the repository (see src/config.py, PTOD_RAW).
+*.zip
+*.gpkg
+*.gpkg.gz

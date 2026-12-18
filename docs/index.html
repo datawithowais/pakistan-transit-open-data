@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Public transport in Peshawar, Karachi and Islamabad: open data analysis | Muhammad Owais, transportation data scientist</title>
+<meta name="description" content="What open data shows about public transport in Peshawar, Karachi and Islamabad: routes, stops, frequencies and how many people live within 500 m of a stop.">
+<meta name="author" content="Muhammad Owais">
+<link rel="canonical" href="https://datawithowais.github.io/pakistan-transit-open-data/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Public transport in Peshawar, Karachi and Islamabad: open data analysis | Muhammad Owais, transportation data scientist">
+<meta property="og:description" content="What open data shows about public transport in Peshawar, Karachi and Islamabad: routes, stops, frequencies and how many people live within 500 m of a stop.">
+<meta property="og:url" content="https://datawithowais.github.io/pakistan-transit-open-data/">
+<meta property="og:image" content="https://datawithowais.github.io/pakistan-transit-open-data/img/map_karachi.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><nav>
+<a href="index.html">Overview</a><a href="peshawar.html">Peshawar</a><a href="karachi.html">Karachi</a><a href="islamabad.html">Islamabad</a>
+</nav></header>
+<main>
+
+<h1>Public transport in Peshawar, Karachi and Islamabad: what open data shows</h1>
+<p class="byline">Analysis by <a href="https://www.linkedin.com/in/muhammad-owais-data-scientist/">Muhammad Owais, transportation data scientist</a> &middot; <a href="https://github.com/datawithowais">GitHub</a> &middot; data downloaded 2026-12-18</p>
+<p class=lede>Pakistan's newer public transport systems are visible in open data mainly through one unofficial GTFS feed. This project uses that feed, open population estimates and OpenStreetMap boundaries to describe the bus rapid transit and bus networks in three cities: how many routes and stops there are, how often buses are stated to run, and how many people live within 500 m of a stop. Each city page ends with its sources and limits.</p>
+<section class="cards"><a class="card" href="peshawar.html"><img src="img/map_peshawar.png" alt="Map of Peshawar routes" loading="lazy">
+<h3>Peshawar</h3><p>10 routes &middot; 95 stop locations &middot; 11.0% of Peshawar District within 500 m of a stop</p></a><a class="card" href="karachi.html"><img src="img/map_karachi.png" alt="Map of Karachi routes" loading="lazy">
+<h3>Karachi</h3><p>20 routes &middot; 391 stop locations &middot; 26.5% of Karachi Division within 500 m of a stop</p></a><a class="card" href="islamabad.html"><img src="img/map_islamabad.png" alt="Map of Islamabad routes" loading="lazy">
+<h3>Islamabad</h3><p>18 routes &middot; 384 stop locations &middot; 24.3% of Islamabad Capital Territory within 500 m of a stop</p></a></section>
+<section><h2>Three cities side by side</h2>
+<div class="tablewrap"><table><thead><tr><th>City</th><th>Study area</th><th class=num>Routes</th><th class=num>Stop locations</th><th class=num>Km of distinct alignments</th><th class=num>Median stop gap (m)</th><th class=num>Population (Kontur)</th><th class=num>Within 500 m of a stop</th><th class=num>Share (%)</th><th class=num>Routes with timetable</th></tr></thead><tbody><tr><td>Peshawar</td><td>Peshawar District</td><td class=num>10</td><td class=num>95</td><td class=num>127.3</td><td class=num>638</td><td class=num>3,818,000</td><td class=num>419,000</td><td class=num>11</td><td class=num>0</td></tr><tr><td>Karachi</td><td>Karachi Division</td><td class=num>20</td><td class=num>391</td><td class=num>339.9</td><td class=num>673</td><td class=num>16,682,000</td><td class=num>4,417,400</td><td class=num>26.5</td><td class=num>2</td></tr><tr><td>Islamabad</td><td>Islamabad Capital Territory</td><td class=num>18</td><td class=num>384</td><td class=num>268</td><td class=num>540</td><td class=num>2,357,000</td><td class=num>572,400</td><td class=num>24.3</td><td class=num>15</td></tr></tbody></table></div>
+<p class=note>Study areas are administrative areas of very different size and character, so the shares are not a ranking. Each one describes reach within its own area.</p></section>
+<section><h2>Scope</h2><ul>
+<li><strong>Peshawar:</strong> Peshawar BRT routes listed under TransPeshawar.</li>
+<li><strong>Karachi:</strong> routes listed under the Sindh Mass Transit Authority agency entry for Karachi: the People's Bus Service and the services the feed groups as Karachi Breeze (Green Line, Orange Line and two related routes).</li>
+<li><strong>Islamabad:</strong> routes listed under the Capital Development Authority whose stops lie inside Islamabad Capital Territory.</li>
+</ul></section>
+<section><h2>Method in brief</h2><ol>
+<li>Searched the Mobility Database catalogue and the Humanitarian Data Exchange for GTFS feeds, and searched the web for feeds published by the operators. The only downloadable feed found for these cities is the PakBus feed, which is unofficial and available for non-commercial use. No official operator feed with an open licence was found.</li>
+<li>Kept only the agencies and cities in scope, then measured routes, stops, stop spacing and route length. Where the feed has a timetable, counted weekday departures and the median gap between buses from 07:00 to 10:00; for Peshawar, read the stated frequency from each route description.</li>
+<li>Estimated walking catchment as the Kontur population within 500 m (straight line) of any stop inside the study area.</li>
+<li>All numbers on these pages are read from the CSV files in <a href="https://github.com/datawithowais/pakistan-transit-open-data/tree/main/output">output/</a>, produced by the Python code in <a href="https://github.com/datawithowais/pakistan-transit-open-data/tree/main/src">src/</a>.</li>
+</ol></section>
+<section><h2>The main gap: official open timetables</h2>
+<p>The feed gives a usable picture of where routes and stops are. What it cannot give, for most routes, is when buses run. An official GTFS feed published by each operator, with timetables or frequencies and an open licence, would make it possible to measure waiting times, access to jobs and services, and change over time, and would let journey-planning apps show every route in these networks.</p></section>
+<section><h2>Data sources and licences</h2>
+<ul class="sources">
+<li><strong>Routes, stops, timetables:</strong> PakBus GTFS feed (catalogued in the Mobility Database as mdb-3638), published by PakBus at <a href="https://pakbus.app/data">pakbus.app/data</a>, downloaded 2026-12-18. No open licence named. The publisher&#x27;s data-use terms allow non-commercial use; revenue-generating use needs the publisher&#x27;s permission. The raw feed is not redistributed in this repository. Found through the <a href="https://mobilitydatabase.org">Mobility Database</a> catalogue, where the feed is marked as unofficial.</li>
+<li><strong>Population:</strong> Kontur Population: Pakistan, release 2026-12-01 (H3 hexagons, resolution 8), downloaded 2026-12-18. Licence: CC BY 4.0. Attribution: Kontur.</li>
+<li><strong>Study area boundaries:</strong> Kontur Boundaries for Pakistan and OpenStreetMap relation 16487010 via the Overpass API, downloaded 2026-12-18. Licence: ODbL 1.0, &copy; OpenStreetMap contributors.</li>
+
+</ul>
+<p>File names, URLs and SHA-256 checksums are in <a href="https://github.com/datawithowais/pakistan-transit-open-data/blob/main/output/data_sources.csv">output/data_sources.csv</a>.</p>
+</section>
+</main>
+<footer>
+<p>Analysis by <a href="https://www.linkedin.com/in/muhammad-owais-data-scientist/">Muhammad Owais, transportation data scientist</a> &middot; <a href="https://github.com/datawithowais">github.com/datawithowais</a> &middot; <a href="https://github.com/datawithowais/pakistan-transit-open-data">Code and CSV outputs</a></p>
+<p>Code: MIT licence. Population: Kontur, CC BY 4.0. Boundaries: &copy; OpenStreetMap contributors, ODbL 1.0. Route and stop data: PakBus GTFS feed, used under its non-commercial data-use terms. This is an independent analysis of public data and is not affiliated with any transit agency.</p>
+</footer>
+</body>
+</html>

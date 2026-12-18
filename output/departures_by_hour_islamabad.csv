@@ -1,0 +1,247 @@
+route_id,hour,departures,route_short_name,route_long_name,network_name
+ammha,6,5,FRB-1,Blue Line,Metro Bus
+ammha,7,8,FRB-1,Blue Line,Metro Bus
+ammha,8,7,FRB-1,Blue Line,Metro Bus
+ammha,9,8,FRB-1,Blue Line,Metro Bus
+ammha,10,7,FRB-1,Blue Line,Metro Bus
+ammha,11,8,FRB-1,Blue Line,Metro Bus
+ammha,12,7,FRB-1,Blue Line,Metro Bus
+ammha,13,8,FRB-1,Blue Line,Metro Bus
+ammha,14,7,FRB-1,Blue Line,Metro Bus
+ammha,15,8,FRB-1,Blue Line,Metro Bus
+ammha,16,7,FRB-1,Blue Line,Metro Bus
+ammha,17,8,FRB-1,Blue Line,Metro Bus
+ammha,18,7,FRB-1,Blue Line,Metro Bus
+ammha,19,8,FRB-1,Blue Line,Metro Bus
+ammha,20,7,FRB-1,Blue Line,Metro Bus
+ammha,21,6,FRB-1,Blue Line,Metro Bus
+ammha,22,1,FRB-1,Blue Line,Metro Bus
+cgxgn,6,3,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+cgxgn,7,3,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+cgxgn,8,3,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+cgxgn,9,3,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+cgxgn,10,3,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+cgxgn,11,3,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+cgxgn,12,3,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+cgxgn,13,3,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+cgxgn,14,3,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+cgxgn,15,3,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+cgxgn,16,3,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+cgxgn,17,3,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+cgxgn,18,3,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+cgxgn,19,3,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+cgxgn,20,3,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+cgxgn,21,3,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+cgxgn,22,1,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus
+d2xss,6,6,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+d2xss,7,6,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+d2xss,8,6,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+d2xss,9,6,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+d2xss,10,6,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+d2xss,11,6,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+d2xss,12,6,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+d2xss,13,6,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+d2xss,14,6,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+d2xss,15,6,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+d2xss,16,6,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+d2xss,17,6,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+d2xss,18,6,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+d2xss,19,6,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+d2xss,20,6,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+d2xss,21,6,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+d2xss,22,1,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus
+fc2ng,6,1,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+fc2ng,7,2,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+fc2ng,8,2,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+fc2ng,9,2,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+fc2ng,10,1,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+fc2ng,11,1,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+fc2ng,12,1,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+fc2ng,13,1,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+fc2ng,14,1,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+fc2ng,15,2,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+fc2ng,16,2,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+fc2ng,17,1,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+fc2ng,18,1,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+fc2ng,19,2,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+fc2ng,20,2,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+fc2ng,21,1,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+fc2ng,22,1,FR-01,Khanna Pul to Nust Metro Station,Feeder bus
+gh79p,6,3,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+gh79p,7,3,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+gh79p,8,3,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+gh79p,9,3,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+gh79p,10,3,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+gh79p,11,3,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+gh79p,12,3,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+gh79p,13,3,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+gh79p,14,3,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+gh79p,15,3,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+gh79p,16,3,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+gh79p,17,3,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+gh79p,18,3,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+gh79p,19,3,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+gh79p,20,3,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+gh79p,21,3,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+gh79p,22,1,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+hghfz,7,1,FR-17,Humak Road to Aari Syedan Terminal,Feeder bus
+hghfz,8,1,FR-17,Humak Road to Aari Syedan Terminal,Feeder bus
+hghfz,9,1,FR-17,Humak Road to Aari Syedan Terminal,Feeder bus
+hghfz,10,1,FR-17,Humak Road to Aari Syedan Terminal,Feeder bus
+hghfz,11,1,FR-17,Humak Road to Aari Syedan Terminal,Feeder bus
+hghfz,12,1,FR-17,Humak Road to Aari Syedan Terminal,Feeder bus
+hghfz,13,1,FR-17,Humak Road to Aari Syedan Terminal,Feeder bus
+hghfz,14,1,FR-17,Humak Road to Aari Syedan Terminal,Feeder bus
+hghfz,15,1,FR-17,Humak Road to Aari Syedan Terminal,Feeder bus
+hghfz,16,1,FR-17,Humak Road to Aari Syedan Terminal,Feeder bus
+hghfz,17,1,FR-17,Humak Road to Aari Syedan Terminal,Feeder bus
+hghfz,18,1,FR-17,Humak Road to Aari Syedan Terminal,Feeder bus
+hghfz,19,1,FR-17,Humak Road to Aari Syedan Terminal,Feeder bus
+hghfz,20,1,FR-17,Humak Road to Aari Syedan Terminal,Feeder bus
+hk52z,6,2,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus
+hk52z,7,2,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus
+hk52z,8,2,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus
+hk52z,9,2,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus
+hk52z,10,2,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus
+hk52z,11,2,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus
+hk52z,12,2,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus
+hk52z,13,2,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus
+hk52z,14,2,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus
+hk52z,15,2,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus
+hk52z,16,2,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus
+hk52z,17,2,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus
+hk52z,18,2,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus
+hk52z,19,2,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus
+hk52z,20,2,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus
+hk52z,21,1,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus
+k4x5v,7,3,FR-11,Golra Morh Metro Station to I-16/4,Feeder bus
+k4x5v,8,2,FR-11,Golra Morh Metro Station to I-16/4,Feeder bus
+k4x5v,9,2,FR-11,Golra Morh Metro Station to I-16/4,Feeder bus
+k4x5v,10,1,FR-11,Golra Morh Metro Station to I-16/4,Feeder bus
+k4x5v,11,1,FR-11,Golra Morh Metro Station to I-16/4,Feeder bus
+k4x5v,12,1,FR-11,Golra Morh Metro Station to I-16/4,Feeder bus
+k4x5v,13,2,FR-11,Golra Morh Metro Station to I-16/4,Feeder bus
+k4x5v,14,2,FR-11,Golra Morh Metro Station to I-16/4,Feeder bus
+k4x5v,15,2,FR-11,Golra Morh Metro Station to I-16/4,Feeder bus
+k4x5v,16,2,FR-11,Golra Morh Metro Station to I-16/4,Feeder bus
+k4x5v,17,2,FR-11,Golra Morh Metro Station to I-16/4,Feeder bus
+k4x5v,18,2,FR-11,Golra Morh Metro Station to I-16/4,Feeder bus
+k4x5v,19,1,FR-11,Golra Morh Metro Station to I-16/4,Feeder bus
+k4x5v,20,1,FR-11,Golra Morh Metro Station to I-16/4,Feeder bus
+mbbkh,6,2,FR-04A,Barakahu to Bari Imam,Feeder bus
+mbbkh,7,3,FR-04A,Barakahu to Bari Imam,Feeder bus
+mbbkh,8,3,FR-04A,Barakahu to Bari Imam,Feeder bus
+mbbkh,9,3,FR-04A,Barakahu to Bari Imam,Feeder bus
+mbbkh,10,3,FR-04A,Barakahu to Bari Imam,Feeder bus
+mbbkh,11,3,FR-04A,Barakahu to Bari Imam,Feeder bus
+mbbkh,12,3,FR-04A,Barakahu to Bari Imam,Feeder bus
+mbbkh,13,3,FR-04A,Barakahu to Bari Imam,Feeder bus
+mbbkh,14,3,FR-04A,Barakahu to Bari Imam,Feeder bus
+mbbkh,15,3,FR-04A,Barakahu to Bari Imam,Feeder bus
+mbbkh,16,3,FR-04A,Barakahu to Bari Imam,Feeder bus
+mbbkh,17,3,FR-04A,Barakahu to Bari Imam,Feeder bus
+mbbkh,18,3,FR-04A,Barakahu to Bari Imam,Feeder bus
+mbbkh,19,3,FR-04A,Barakahu to Bari Imam,Feeder bus
+mbbkh,20,3,FR-04A,Barakahu to Bari Imam,Feeder bus
+mbbkh,21,3,FR-04A,Barakahu to Bari Imam,Feeder bus
+mbbkh,22,1,FR-04A,Barakahu to Bari Imam,Feeder bus
+pkw2j,6,6,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pkw2j,7,6,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pkw2j,8,6,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pkw2j,9,6,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pkw2j,10,6,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pkw2j,11,6,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pkw2j,12,6,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pkw2j,13,6,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pkw2j,14,6,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pkw2j,15,6,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pkw2j,16,6,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pkw2j,17,6,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pkw2j,18,6,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pkw2j,19,6,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pkw2j,20,6,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pkw2j,21,6,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pkw2j,22,1,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus
+pqa7d,6,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,7,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,8,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,9,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,10,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,11,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,12,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,13,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,14,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,15,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,16,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,17,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,18,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,19,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,20,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,21,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,22,3,FR-15,Gulberg to Rawat,Feeder bus
+pqa7d,23,1,FR-15,Gulberg to Rawat,Feeder bus
+px6f2,6,4,FRG-1,Green Line,Metro Bus
+px6f2,7,8,FRG-1,Green Line,Metro Bus
+px6f2,8,12,FRG-1,Green Line,Metro Bus
+px6f2,9,11,FRG-1,Green Line,Metro Bus
+px6f2,10,9,FRG-1,Green Line,Metro Bus
+px6f2,11,9,FRG-1,Green Line,Metro Bus
+px6f2,12,8,FRG-1,Green Line,Metro Bus
+px6f2,13,9,FRG-1,Green Line,Metro Bus
+px6f2,14,8,FRG-1,Green Line,Metro Bus
+px6f2,15,9,FRG-1,Green Line,Metro Bus
+px6f2,16,8,FRG-1,Green Line,Metro Bus
+px6f2,17,9,FRG-1,Green Line,Metro Bus
+px6f2,18,9,FRG-1,Green Line,Metro Bus
+px6f2,19,8,FRG-1,Green Line,Metro Bus
+px6f2,20,7,FRG-1,Green Line,Metro Bus
+px6f2,21,4,FRG-1,Green Line,Metro Bus
+px6f2,22,1,FRG-1,Green Line,Metro Bus
+rs787,6,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+rs787,7,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+rs787,8,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+rs787,9,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+rs787,10,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+rs787,11,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+rs787,12,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+rs787,13,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+rs787,14,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+rs787,15,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+rs787,16,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+rs787,17,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+rs787,18,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+rs787,19,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+rs787,20,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+rs787,21,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+rs787,22,1,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus
+tsvz7,6,5,FR-08B,Khanna Pul Terminal to Nilore,Feeder bus
+tsvz7,7,5,FR-08B,Khanna Pul Terminal to Nilore,Feeder bus
+tsvz7,8,5,FR-08B,Khanna Pul Terminal to Nilore,Feeder bus
+tsvz7,9,5,FR-08B,Khanna Pul Terminal to Nilore,Feeder bus
+tsvz7,10,5,FR-08B,Khanna Pul Terminal to Nilore,Feeder bus
+tsvz7,11,5,FR-08B,Khanna Pul Terminal to Nilore,Feeder bus
+tsvz7,12,5,FR-08B,Khanna Pul Terminal to Nilore,Feeder bus
+tsvz7,13,5,FR-08B,Khanna Pul Terminal to Nilore,Feeder bus
+tsvz7,14,5,FR-08B,Khanna Pul Terminal to Nilore,Feeder bus
+tsvz7,15,5,FR-08B,Khanna Pul Terminal to Nilore,Feeder bus
+tsvz7,16,5,FR-08B,Khanna Pul Terminal to Nilore,Feeder bus
+tsvz7,17,5,FR-08B,Khanna Pul Terminal to Nilore,Feeder bus
+tsvz7,18,5,FR-08B,Khanna Pul Terminal to Nilore,Feeder bus
+tsvz7,19,1,FR-08B,Khanna Pul Terminal to Nilore,Feeder bus
+z3dcy,6,5,FR-14,Barakahu to Mandi Morh,Feeder bus
+z3dcy,7,5,FR-14,Barakahu to Mandi Morh,Feeder bus
+z3dcy,8,5,FR-14,Barakahu to Mandi Morh,Feeder bus
+z3dcy,9,5,FR-14,Barakahu to Mandi Morh,Feeder bus
+z3dcy,10,5,FR-14,Barakahu to Mandi Morh,Feeder bus
+z3dcy,11,5,FR-14,Barakahu to Mandi Morh,Feeder bus
+z3dcy,12,5,FR-14,Barakahu to Mandi Morh,Feeder bus
+z3dcy,13,5,FR-14,Barakahu to Mandi Morh,Feeder bus
+z3dcy,14,5,FR-14,Barakahu to Mandi Morh,Feeder bus
+z3dcy,15,5,FR-14,Barakahu to Mandi Morh,Feeder bus
+z3dcy,16,5,FR-14,Barakahu to Mandi Morh,Feeder bus
+z3dcy,17,5,FR-14,Barakahu to Mandi Morh,Feeder bus
+z3dcy,18,5,FR-14,Barakahu to Mandi Morh,Feeder bus
+z3dcy,19,5,FR-14,Barakahu to Mandi Morh,Feeder bus
+z3dcy,20,5,FR-14,Barakahu to Mandi Morh,Feeder bus
+z3dcy,21,5,FR-14,Barakahu to Mandi Morh,Feeder bus
+z3dcy,22,1,FR-14,Barakahu to Mandi Morh,Feeder bus

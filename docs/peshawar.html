@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peshawar public transport: open data analysis | Muhammad Owais, transportation data scientist</title>
+<meta name="description" content="Open data look at the Peshawar BRT network: 10 routes, 95 stops, stated frequencies and how many people live within 500 m of a stop.">
+<meta name="author" content="Muhammad Owais">
+<link rel="canonical" href="https://datawithowais.github.io/pakistan-transit-open-data/peshawar.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Peshawar public transport: open data analysis | Muhammad Owais, transportation data scientist">
+<meta property="og:description" content="Open data look at the Peshawar BRT network: 10 routes, 95 stops, stated frequencies and how many people live within 500 m of a stop.">
+<meta property="og:url" content="https://datawithowais.github.io/pakistan-transit-open-data/peshawar.html">
+<meta property="og:image" content="https://datawithowais.github.io/pakistan-transit-open-data/img/map_peshawar.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><nav>
+<a href="index.html">Overview</a><a href="peshawar.html">Peshawar</a><a href="karachi.html">Karachi</a><a href="islamabad.html">Islamabad</a>
+</nav></header>
+<main>
+
+<h1>Peshawar public transport: what open data shows</h1>
+<p class="byline">Analysis by <a href="https://www.linkedin.com/in/muhammad-owais-data-scientist/">Muhammad Owais, transportation data scientist</a> &middot; <a href="https://github.com/datawithowais">GitHub</a> &middot; data downloaded 2026-12-18</p>
+<p class=lede>This page looks at the Peshawar BRT routes listed under TransPeshawar in an openly downloadable GTFS feed. It counts routes and stops, reads the stated frequency of each route, and estimates how many people live within 500 m of a stop.</p>
+<section class="tiles"><div class="tile"><div class="v">10</div><div class="k">BRT routes in the feed</div></div><div class="tile"><div class="v">95</div><div class="k">Stop locations</div></div><div class="tile"><div class="v">5</div><div class="k">Routes stated every 6 min</div></div><div class="tile"><div class="v">638 m</div><div class="k">Median gap between stops</div></div><div class="tile"><div class="v">419,000</div><div class="k">People within 500 m of a stop</div></div><div class="tile"><div class="v">11.0%</div><div class="k">Share of district population</div></div></section>
+<figure><img src="img/map_peshawar.png" alt="Map of Peshawar BRT routes and stops over population density" loading="lazy"><figcaption>Peshawar BRT routes and stops in the feed, over estimated population. The feed has no route shapes for Peshawar, so lines join stops; where an express route skips stops, the line follows the stops of other routes on the same street.</figcaption></figure>
+<section><h2>What the data shows</h2><ol class="obs">
+<li><h3>Frequent service is concentrated on the main corridor</h3><p>5 of the 10 routes have a stated frequency of about every 6 minutes. Two of them, ER-01 and SR-02, run the full Chamkani to Karkhano corridor, so the corridor has a stated combined frequency of about 20 buses an hour before counting the routes that share part of it.</p><p class="means"><strong>What this means:</strong> Most riders on the corridor should not need a timetable. Waiting time matters more for the branch routes, which run every 10 to 15 minutes.</p></li>
+<li><h3>Express routes stop far less often</h3><p>The three express routes (ER-01, ER-09, ER-10) have a median gap between stops of 1,359 to 1,919 m. The direct routes (DR-03A, DR-03B, DR-05, DR-06, DR-07) stop every 417 to 528 m.</p><p class="means"><strong>What this means:</strong> The network offers two clear products: fast trips across the city and local coverage. Journey planners should show both, so riders can pick the faster one.</p></li>
+<li><h3>Service hours differ by route</h3><p>4 routes are stated to run until 22:00. 3 routes stop before 20:00: ER-10 at 18:10, ER-01 at 19:00, ER-09 at 19:50.</p><p class="means"><strong>What this means:</strong> Evening riders depend on a smaller set of routes. Clear evening service information at stations would help people plan the trip home.</p></li>
+<li><h3>A modest share of the district lives next to a stop</h3><p>About 419,000 people, 11.0% of the estimated 3.82 million people in Peshawar District, live within 500 m (straight line) of a stop in the feed. The district includes large rural areas, so the share for the urban area alone would be higher.</p><p class="means"><strong>What this means:</strong> The BRT stations reach a dense strip of the city. Extending direct routes into neighbourhoods with many people but no stop is the clearest way to widen that reach.</p></li>
+<li><h3>Transfers are built into the network</h3><p>38 of the 95 stop locations (40.0%) are served by two or more routes, and the busiest location is served by 6.</p><p class="means"><strong>What this means:</strong> These shared stops are where clear signs, maps and real-time information give the most value per rider.</p></li>
+</ol></section>
+<figure><img src="img/chart_peshawar_headway.png" alt="Bar chart of stated minutes between buses for each Peshawar BRT route" loading="lazy"><figcaption>Stated frequency from the route descriptions in the feed. These are approximate values, not a timetable.</figcaption></figure>
+<section><h2>Routes</h2>
+<div class="tablewrap"><table><thead><tr><th>Route</th><th>Name</th><th class=num>Every (min)</th><th>Stated hours</th><th class=num>Stops</th><th class=num>Median stop gap (m)</th><th class=num>Length (km)*</th></tr></thead><tbody><tr><td>DR-03A</td><td>Dabgari Gardens to Kohat Adda</td><td class=num>10</td><td>06:15 to 21:00</td><td class=num>10</td><td class=num>482</td><td class=num>4.4</td></tr><tr><td>DR-03B</td><td>Malik Saad Shaheed to Shah Alam Pul</td><td class=num>10</td><td>06:15 to 22:00</td><td class=num>23</td><td class=num>493</td><td class=num>10.1</td></tr><tr><td>DR-05</td><td>Mall of Hayatabad to Phase 6 Terminal</td><td class=num>15</td><td>06:15 to 22:00</td><td class=num>13</td><td class=num>528</td><td class=num>6.3</td></tr><tr><td>DR-06</td><td>Mall of Hayatabad to Phase 7 Terminal</td><td class=num>15</td><td>06:15 to 22:00</td><td class=num>16</td><td class=num>417</td><td class=num>7</td></tr><tr><td>DR-07</td><td>Karkhano to Phase 7 Terminal</td><td class=num>15</td><td>07:00 to 20:00</td><td class=num>14</td><td class=num>510</td><td class=num>7.1</td></tr><tr><td>ER-01</td><td>Chamkani to Karkhano</td><td class=num>6</td><td>06:30 to 19:00</td><td class=num>11</td><td class=num>1,919</td><td class=num>21</td></tr><tr><td>ER-09</td><td>Gulbahar Chowk to Phase 6 Terminal</td><td class=num>6</td><td>07:25 to 19:50</td><td class=num>14</td><td class=num>1,475</td><td class=num>19.3</td></tr><tr><td>ER-10</td><td>Hospital Chowk to Kohat Adda</td><td class=num>6</td><td>07:50 to 18:10</td><td class=num>10</td><td class=num>1,359</td><td class=num>15.3</td></tr><tr><td>SR-02</td><td>Chamkani to Karkhano</td><td class=num>6</td><td>06:00 to 22:00</td><td class=num>30</td><td class=num>718</td><td class=num>23.1</td></tr><tr><td>SR-08</td><td>Gulbahar Chowk to Mall of Hayatabad</td><td class=num>6</td><td>07:40 to 21:10</td><td class=num>18</td><td class=num>758</td><td class=num>13.7</td></tr></tbody></table></div>
+<p class=note>* Straight-line distance between consecutive stops, because the feed has no route shapes for Peshawar. Road distance is longer.</p></section>
+<section><h2>Data sources and licences</h2>
+<ul class="sources">
+<li><strong>Routes, stops, timetables:</strong> PakBus GTFS feed (catalogued in the Mobility Database as mdb-3638), published by PakBus at <a href="https://pakbus.app/data">pakbus.app/data</a>, downloaded 2026-12-18. No open licence named. The publisher&#x27;s data-use terms allow non-commercial use; revenue-generating use needs the publisher&#x27;s permission. The raw feed is not redistributed in this repository. Found through the <a href="https://mobilitydatabase.org">Mobility Database</a> catalogue, where the feed is marked as unofficial.</li>
+<li><strong>Population:</strong> Kontur Population: Pakistan, release 2026-12-01 (H3 hexagons, resolution 8), downloaded 2026-12-18. Licence: CC BY 4.0. Attribution: Kontur.</li>
+<li><strong>Study area boundaries:</strong> Kontur Boundaries for Pakistan and OpenStreetMap relation 16487010 via the Overpass API, downloaded 2026-12-18. Licence: ODbL 1.0, &copy; OpenStreetMap contributors.</li>
+
+</ul>
+<p>File names, URLs and SHA-256 checksums are in <a href="https://github.com/datawithowais/pakistan-transit-open-data/blob/main/output/data_sources.csv">output/data_sources.csv</a>.</p>
+</section>
+<section><h2>Limits</h2><ul><li>The route and stop data come from a single unofficial feed compiled by PakBus. It has not been checked against agency records, and routes or stops may have changed since the download date.</li>
+<li>The walking catchment uses straight-line distance of 500 m, not distance along streets. Real walking distances are longer, so the true number of people within a 500 m walk is lower.</li>
+<li>Kontur population is a modelled estimate on hexagons of about 0.74 km&sup2;. Each hexagon's population is spread evenly over 49 smaller hexagons to measure the catchment, which assumes people are evenly spread inside each hexagon.</li>
+<li>A stop location joins stop records within 60 m of each other, which merges stops on opposite sides of a road. Counts of stop locations are therefore lower than counts of stop records in the feed.</li>
+<li>The feed has no timetable for Peshawar. Frequencies and hours come from the text of each route description in the feed ("About every N min"), so they are approximate.</li>
+<li>Fares are not in the feed for Peshawar.</li>
+<li>Route lengths are straight lines between stops and understate road distance.</li></ul></section>
+</main>
+<footer>
+<p>Analysis by <a href="https://www.linkedin.com/in/muhammad-owais-data-scientist/">Muhammad Owais, transportation data scientist</a> &middot; <a href="https://github.com/datawithowais">github.com/datawithowais</a> &middot; <a href="https://github.com/datawithowais/pakistan-transit-open-data">Code and CSV outputs</a></p>
+<p>Code: MIT licence. Population: Kontur, CC BY 4.0. Boundaries: &copy; OpenStreetMap contributors, ODbL 1.0. Route and stop data: PakBus GTFS feed, used under its non-commercial data-use terms. This is an independent analysis of public data and is not affiliated with any transit agency.</p>
+</footer>
+</body>
+</html>

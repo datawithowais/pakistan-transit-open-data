@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2026 Muhammad Owais
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+The MIT licence above covers the code only. The data used and the outputs
+derived from it carry their own terms:
+
+- Population: Kontur Population, Pakistan (release 2026-12-01). CC BY 4.0.
+  Attribution: Kontur.
+- Boundaries: Kontur Boundaries, Pakistan, and OpenStreetMap relation
+  16487010. Open Database License (ODbL) 1.0.
+  © OpenStreetMap contributors. https://www.openstreetmap.org/copyright
+- Routes, stops and timetables: PakBus GTFS feed (https://pakbus.app/data).
+  No open licence is named; the publisher allows non-commercial use and asks
+  that revenue-generating uses obtain permission first. The raw feed is not
+  included in this repository. The CSV files in output/ and the maps in
+  docs/img/ are derived from it and are shared on the same non-commercial
+  basis.

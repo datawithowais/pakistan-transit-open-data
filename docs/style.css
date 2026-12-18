@@ -1,0 +1,18 @@
+:root{--text:#191919;--muted:#666;--line:#e5e5e5;--accent:#257de0;--bg:#fff;--soft:#f6f7f9}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--text);background:var(--bg)}
+.top{border-bottom:1px solid var(--line);background:var(--soft)}.top nav{max-width:1000px;margin:0 auto;padding:.7rem 1.2rem;display:flex;gap:1.2rem;flex-wrap:wrap}
+.top a{color:var(--text);text-decoration:none;font-weight:600}.top a:hover{color:var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:1.5rem 1.2rem 3rem}h1{font-size:1.9rem;line-height:1.25;margin:.5rem 0}
+h2{font-size:1.35rem;margin-top:2.4rem;border-top:1px solid var(--line);padding-top:1.2rem}h3{font-size:1.05rem;margin:.2rem 0}
+a{color:var(--accent)}.byline{color:var(--muted);font-size:.95rem}.lede{font-size:1.08rem}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin:1.5rem 0}
+.tile{background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:.8rem}.tile .v{font-size:1.5rem;font-weight:700}.tile .k{color:var(--muted);font-size:.85rem}
+figure{margin:1.8rem 0}figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:4px}figcaption{color:var(--muted);font-size:.9rem;margin-top:.4rem}
+.obs{padding-left:1.2rem}.obs li{margin-bottom:1.2rem}.means{background:var(--soft);border-left:3px solid var(--accent);padding:.5rem .8rem}
+.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.88rem}th,td{border-bottom:1px solid var(--line);padding:.4rem .5rem;text-align:left;vertical-align:top}
+th{background:var(--soft)}td.num,th.num{text-align:right}.note{color:var(--muted);font-size:.88rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.5rem 0}
+.card{display:block;border:1px solid var(--line);border-radius:6px;padding:.8rem;text-decoration:none;color:var(--text)}.card:hover{border-color:var(--accent)}
+.card img{width:100%;height:170px;object-fit:cover;border-radius:4px}.card p{color:var(--muted);font-size:.9rem;margin:.3rem 0 0}
+.sources li{margin-bottom:.5rem}footer{border-top:1px solid var(--line);background:var(--soft);color:var(--muted);font-size:.85rem}
+footer p{max-width:1000px;margin:.6rem auto;padding:0 1.2rem}

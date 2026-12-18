@@ -1,0 +1,4 @@
+city,study_area,area_population_kontur,routes,distinct_alignments,networks,stop_records,stop_locations,stop_records_outside_area,total_route_km,route_km_distinct_alignments,routes_with_straight_line_length,median_stop_spacing_m,stop_locations_2plus_routes_pct,max_routes_at_one_location,population_within_500m,share_within_500m_pct,routes_with_timetable,routes_with_stated_headway,women_only_routes,excluded_routes
+Peshawar,Peshawar District,3818000,10,10,1,95,95,0,127.3,127.3,10,638.0,40.0,6,419000,11.0,0,10,0,0
+Karachi,Karachi Division,16682000,20,14,2,849,391,0,517.0,339.9,1,673.0,63.4,8,4417400,26.5,2,0,6,0
+Islamabad,Islamabad Capital Territory,2357000,18,18,2,722,384,10,268.0,268.0,7,540.0,18.2,7,572400,24.3,15,0,0,4

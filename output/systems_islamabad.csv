@@ -1,0 +1,3 @@
+network_name,routes,women_only_routes,total_route_km,median_route_km,median_stop_spacing_m,routes_with_timetable,stop_locations,route_km_distinct_alignments
+Feeder bus,16,0,234.2,15.2,517.5,13,376,234.2
+Metro Bus,2,0,33.8,16.9,1016.0,2,42,33.8

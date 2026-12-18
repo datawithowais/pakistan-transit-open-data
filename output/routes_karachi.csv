@@ -1,0 +1,21 @@
+route_id,route_short_name,route_long_name,network_name,women_only,stated_headway_min,stated_first,stated_last,length_method,unique_stops,median_stop_spacing_m,length_km,weekday_departures,first_departure,last_departure,median_headway_07_10_min,alignment_group
+dwnzx,1,Green Line,Karachi Breeze,False,,,,feed shape,44,735.0,20.1,235.0,07:00,23:00,3.0,cnkza
+qbkhz,2,Orange Line,Karachi Breeze,False,,,,feed shape,20,1044.0,15.2,,,,,qbkhz
+hcw2m,3-Exp,Abdullah Chowk to Numaish,Karachi Breeze,False,,,,feed shape,14,3022.0,17.7,21.0,07:02,10:02,8.0,hcw2m
+cnkza,4-PB,Pink Bus (women only): Abdullah Chowk to Numaish,Karachi Breeze,True,,,,feed shape,44,735.0,18.1,,,,,cnkza
+f82k8,EV-03,Malir Cantt to Numaish,Peoples Bus Service,False,,,,feed shape,54,659.0,21.7,,,,,f82k8
+vzwy3,Pink-1,Pink Bus (women only): Khokhrapar No 1 to Tower,Peoples Bus Service,True,,,,feed shape,73,593.0,24.2,,,,,f8bjz
+v3kbv,Pink-2,Pink Bus (women only): Power House Chowrangi to Korangi Crossing,Peoples Bus Service,True,,,,feed shape,74,674.0,28.1,,,,,ps3vy
+kazpg,Pink-3,Pink Bus (women only): Power House Chowrangi to Nasir Jump,Peoples Bus Service,True,,,,feed shape,84,725.0,32.9,,,,,kazpg
+exkas,Pink-9,Pink Bus (women only): Gulshan-e-Hadeed to Tower,Peoples Bus Service,True,,,,feed shape,106,726.0,42.1,,,,,exkas
+rme55,Pink10,Pink Bus (women only): Quaid e Azam Mazar to Ibrahim Hyderi,Peoples Bus Service,True,,,,feed shape,86,567.0,27.8,,,,,awvfs
+f8bjz,R1,Khokhrapar No 1 to Dockyard Stop,Peoples Bus Service,False,,,,feed shape,80,633.0,28.1,,,,,f8bjz
+awvfs,R10,Quaid e Azam Mazar to Ibrahim Hyderi,Peoples Bus Service,False,,,,feed shape,86,567.0,27.8,,,,,awvfs
+gbwvy,R11,Shireen Jinnah Colony to Miran Naka,Peoples Bus Service,False,,,,feed shape,65,551.0,20.3,,,,,gbwvy
+vsxp8,R12,Khokhrapar Chaman Colony to Lucky Star,Peoples Bus Service,False,,,,feed shape,95,553.0,32.2,,,,,vsxp8
+hpyev,R13,Tower to Hawks Bay Bus Stop,Peoples Bus Service,False,,,,feed shape,33,1029.0,18.1,,,,,hpyev
+ps3vy,R2,Power House Chowrangi to Korangi Crossing,Peoples Bus Service,False,,,,feed shape,74,674.0,28.1,,,,,ps3vy
+vnzxk,R3,Power House Chowrangi to Nasir Jump,Peoples Bus Service,False,,,,straight line between stops,84,725.0,32.9,,,,,kazpg
+f3waz,R4,Power House Chowrangi to Jackson Market,Peoples Bus Service,False,,,,feed shape,73,484.0,23.1,,,,,f3waz
+q54r7,R8,Tower to Yousuf Goth Bus Stop,Peoples Bus Service,False,,,,feed shape,45,625.0,16.4,,,,,q54r7
+kzqs8,R9,Gulshan-e-Hadeed to Tower,Peoples Bus Service,False,,,,feed shape,106,726.0,42.1,,,,,exkas

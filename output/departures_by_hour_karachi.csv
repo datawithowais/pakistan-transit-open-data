@@ -1,0 +1,22 @@
+route_id,hour,departures,route_short_name,route_long_name,network_name
+dwnzx,7,15,1,Green Line,Karachi Breeze
+dwnzx,8,18,1,Green Line,Karachi Breeze
+dwnzx,9,19,1,Green Line,Karachi Breeze
+dwnzx,10,14,1,Green Line,Karachi Breeze
+dwnzx,11,15,1,Green Line,Karachi Breeze
+dwnzx,12,14,1,Green Line,Karachi Breeze
+dwnzx,13,14,1,Green Line,Karachi Breeze
+dwnzx,14,13,1,Green Line,Karachi Breeze
+dwnzx,15,12,1,Green Line,Karachi Breeze
+dwnzx,16,14,1,Green Line,Karachi Breeze
+dwnzx,17,16,1,Green Line,Karachi Breeze
+dwnzx,18,17,1,Green Line,Karachi Breeze
+dwnzx,19,12,1,Green Line,Karachi Breeze
+dwnzx,20,16,1,Green Line,Karachi Breeze
+dwnzx,21,14,1,Green Line,Karachi Breeze
+dwnzx,22,11,1,Green Line,Karachi Breeze
+dwnzx,23,1,1,Green Line,Karachi Breeze
+hcw2m,7,5,3-Exp,Abdullah Chowk to Numaish,Karachi Breeze
+hcw2m,8,8,3-Exp,Abdullah Chowk to Numaish,Karachi Breeze
+hcw2m,9,7,3-Exp,Abdullah Chowk to Numaish,Karachi Breeze
+hcw2m,10,1,3-Exp,Abdullah Chowk to Numaish,Karachi Breeze

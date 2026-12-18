@@ -1,0 +1,19 @@
+route_id,route_short_name,route_long_name,network_name,women_only,stated_headway_min,stated_first,stated_last,length_method,unique_stops,median_stop_spacing_m,length_km,weekday_departures,first_departure,last_departure,median_headway_07_10_min,alignment_group
+fc2ng,FR-01,Khanna Pul to Nust Metro Station,Feeder bus,False,,,,straight line between stops,61,616.0,21.0,24.0,06:00,22:00,30.0,fc2ng
+rs787,FR-03A,PIMS Hospital to Said Pur Village,Feeder bus,False,,,,feed shape,30,680.0,11.8,17.0,06:00,22:00,60.0,rs787
+az9zx,FR-04,PIMS Hospital to Aiwan e Sadar Colony,Feeder bus,False,,,,feed shape,46,481.0,13.6,,,,,az9zx
+mbbkh,FR-04A,Barakahu to Bari Imam,Feeder bus,False,,,,straight line between stops,23,441.0,6.2,48.0,06:20,22:00,20.0,mbbkh
+ec57p,FR-04B,Shuttle Service Terminal loop,Feeder bus,False,,,,feed shape,20,266.0,8.0,,,,,ec57p
+hk52z,FR-06,PIMS Hospital to E-11 Markaz,Feeder bus,False,,,,feed shape,57,532.0,19.9,31.0,06:00,21:00,30.0,hk52z
+d2xss,FR-07,PIMS Hospital to G-10 Metro Station,Feeder bus,False,,,,straight line between stops,66,385.0,12.6,97.0,06:00,22:00,10.0,d2xss
+gh79p,FR-08A,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus,False,,,,feed shape,49,503.0,17.5,49.0,06:00,22:00,20.0,gh79p
+tsvz7,FR-08B,Khanna Pul Terminal to Nilore,Feeder bus,False,,,,straight line between stops,56,475.0,13.1,66.0,06:00,19:00,12.0,tsvz7
+pkw2j,FR-08C,PIMS Hospital to Capt. Naeem Tufail Shaheed Chowk,Feeder bus,False,,,,feed shape,46,663.0,19.2,97.0,06:00,22:00,10.0,pkw2j
+k4x5v,FR-11,Golra Morh Metro Station to I-16/4,Feeder bus,False,,,,feed shape,39,544.0,16.0,24.0,07:00,20:45,30.0,k4x5v
+z3dcy,FR-14,Barakahu to Mandi Morh,Feeder bus,False,,,,straight line between stops,41,726.0,20.4,81.0,06:00,22:00,12.0,z3dcy
+cgxgn,FR-14A,Barakahu Terminal to Satra Meel,Feeder bus,False,,,,feed shape,29,377.0,6.6,49.0,06:00,22:00,20.0,cgxgn
+pqa7d,FR-15,Gulberg to Rawat,Feeder bus,False,,,,straight line between stops,27,1061.0,14.9,52.0,06:00,23:00,20.0,pqa7d
+hghfz,FR-17,Humak Road to Aari Syedan Terminal,Feeder bus,False,,,,feed shape,64,467.0,15.5,14.0,07:00,20:00,60.0,hghfz
+zqkzn,ST-02,PIMS to Capt. Naeem Tufail Shaheed Chowk,Feeder bus,False,,,,straight line between stops,45,603.0,17.9,,,,,zqkzn
+ammha,FRB-1,Blue Line,Metro Bus,False,,,,feed shape,32,1043.0,18.1,117.0,06:00,22:00,8.0,ammha
+px6f2,FRG-1,Green Line,Metro Bus,False,,,,feed shape,25,989.0,15.7,133.0,06:00,22:00,5.0,px6f2
