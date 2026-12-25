@@ -1,6 +1,6 @@
 # Public transport in Peshawar, Karachi and Islamabad: what open data shows
 
-Analysis by [Muhammad Owais, transportation data scientist](https://www.linkedin.com/in/muhammad-owais-data-scientist/) · [GitHub](https://github.com/datawithowais)
+Analysis by [Muhammad Owais, transportation data scientist](https://www.linkedin.com/in/muhammad-owais-962071292/) · [GitHub](https://github.com/datawithowais)
 
 Site: https://datawithowais.github.io/pakistan-transit-open-data/
 

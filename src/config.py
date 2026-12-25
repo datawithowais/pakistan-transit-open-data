@@ -16,7 +16,7 @@ IMG = DOCS / "img"
 SITE_URL = "https://datawithowais.github.io/pakistan-transit-open-data/"
 AUTHOR = "Muhammad Owais"
 AUTHOR_ROLE = "transportation data scientist"
-LINKEDIN = "https://www.linkedin.com/in/muhammad-owais-data-scientist/"
+LINKEDIN = "https://www.linkedin.com/in/muhammad-owais-962071292/"
 GITHUB = "https://github.com/datawithowais"
 REPO_URL = "https://github.com/datawithowais/pakistan-transit-open-data"
 
